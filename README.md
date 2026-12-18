@@ -1,24 +1,9 @@
-[README.md](https://github.com/user-attachments/files/36415798/README.md)
 # BAI VIBE Portfolio
 
-A responsive one-page portfolio for an automotive photographer / videographer.
-
-## Preview locally
-Open `index.html` in your browser.
-
 ## Publish with GitHub Pages
-1. Create a new public repository on GitHub (for example: `bai-vibe-portfolio`).
-2. Upload `index.html`, `style.css`, and `script.js` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then Save.
-6. Wait for GitHub to publish the site. Your URL will look like `https://YOUR-USERNAME.github.io/bai-vibe-portfolio/`.
+1. Upload the contents of this folder to the root of your GitHub repository (keep `index.html` at the root).
+2. Commit the changes to the `main` branch.
+3. In Settings → Pages, select Deploy from a branch, `main`, and `/(root)`.
 
-## Personalize before publishing
-- Replace the six project image URLs in `style.css` (`.image-one:before` through `.image-six:before`) with your own image URLs or local image paths.
-- Replace the portrait placeholder in the About section with your own portrait.
-- Edit the About text in `index.html`.
-- Update the email, Instagram and YouTube links in the Contact section.
-- Change the title and description in the `<head>` if needed.
-
-All project names, dates, images and contact details in this starter are sample content. Replace them with accurate information before using the site professionally.
+## Hero video
+The homepage plays `videos/hero-01.mp4` followed by `videos/hero-02.mp4`, then repeats the sequence continuously. Playback is muted and inline. Replace either MP4 while keeping the same filenames to use different footage.
